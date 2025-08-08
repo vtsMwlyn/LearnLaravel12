@@ -1,0 +1,1 @@
+<input {!! $attributes->merge(['class' => 'py-2 px-4 rounded-lg border-1 border-white']) !!} />
